@@ -10,7 +10,7 @@ Este proyecto va a ser un PIM (Product Information Management) desarrollado util
 ## Instalación
 1. Clona el repositorio:
 ```bash 
-git clone    
+git clone https://github.com/AlejandroBecJim/proyectomern.git
 ```
 2. Navega al directorio del proyecto:
 ```bash
